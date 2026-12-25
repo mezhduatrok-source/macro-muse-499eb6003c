@@ -1,0 +1,10 @@
+{
+  "goal": {
+    "calories": 2100,
+    "protein": 130,
+    "carbs": 230,
+    "fat": 70
+  },
+  "journal": "journal.json",
+  "extra_foods": {}
+}

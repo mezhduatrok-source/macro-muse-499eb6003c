@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+journal.json
+export.md
+config.junit.json
+.DS_Store
